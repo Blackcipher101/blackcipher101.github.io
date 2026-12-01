@@ -179,6 +179,7 @@
                 <li data-pt="lio">Moved FAST-LIO2 and the map localizer onto the Jetson Orin GPU with exact results: 0 mismatches against the CPU code over 7.27 M nearest-neighbour searches.</li>
                 <li data-pt="lio"><b>2.9× less CPU</b> for FAST-LIO2 (0.46 → 0.16 cores) and <b>2.5× less</b> for the whole localization chain (1.24 → 0.49 cores), measured live on the robot.</li>
                 <li data-pt="lio"><b>2.2× faster</b> per scan (42.9 → 19.8 ms median, bag replay on the Orin) and <b>7× lower</b> point-cloud merge latency (104 → 14 ms, live).</li>
+                <li data-pt="plan">Rewrote motion planning for TCR to run in parallel on any hardware (CUDA, OpenCL, SYCL and Vulkan): planning time down from <b>45 s to 10 ms</b>, and <b>2.5× faster than NVIDIA cuRobo</b>.</li>
               </ul>
             </div>
           </li>
